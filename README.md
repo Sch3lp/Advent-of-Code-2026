@@ -1,3 +1,3 @@
-# Advent-of-Code-2025
+# Advent-of-Code-2026
 
-Advent of Code 2025 in Kotlin.
+Advent of Code 2026 in Kotlin.
